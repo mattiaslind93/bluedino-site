@@ -16,6 +16,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://bluedino.se/mastodino/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://bluedino.se/mastodino/privacy/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://bluedino.se/mastodino/support/</loc>
     <lastmod>2026-10-26</lastmod>
     <priority>0.3</priority>
